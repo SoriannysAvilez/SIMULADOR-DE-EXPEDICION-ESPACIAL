@@ -56,6 +56,7 @@ Cada misión deberá indicar:
 - Oxígeno requerido
 - Cantidad mínima de astronautas
 - Especialidades requeridas
+- entre otras atributos
 
 ## RF10 - Seleccionar Astronautas
 

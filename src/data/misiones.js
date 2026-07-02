@@ -5,17 +5,21 @@ export const misiones = [
     "descripcion": "Encontrar rocas",
     "dificultad": 3,
     "recompensa": 120,
-    "tiempo": 45,
+    "tiempo": 5,
     "imagen": "https://cloudfront-eu-central-1.images.arcpublishing.com/prisaradio/S7QKQXPRGFKTBL6ITGESOJ32HQ.jpg",
     "requerimientos": { "combustible": 90, "oxigeno": 70, "astronautas": 4, "comida": 50, "energia": 40 },
-    "consumo": { "astronautas": 1, "combustible": 90, "oxigeno": 10, "comida": 10, "energia": 10 },
-    "especialidades": [
+    "consumo": { "astronautas": 2, "combustible": 90, "oxigeno": 70, "comida": 50, "energia": 40 },
+    "especialidades": [// especialidades requeridas
       { "rol": "Ingeniero", "asignado": false },
       { "rol": "Médico", "asignado": false }
     ],
     "listAstronautas": [
-      { id: 1, nombre: "Alex", rol: "Ingeniero" }
-    ]
+      { id: 1, nombre: "Alex", rol: "Ingeniero" },
+      { id: 2, nombre: "Alex", rol: "Médico" },
+      { id: 3, nombre: "Alex", rol: "Científico" },
+      { id: 4, nombre: "Alex", rol: "Piloto" }
+    ],
+    "estado": "Disponible"
   },
   {
     "id": 2,
@@ -33,7 +37,8 @@ export const misiones = [
     ],
     "listAstronautas": [
       { id: 1, nombre: "Alex", rol: "Ingeniero" }
-    ]
+    ],
+    "estado": "Disponible"
   },
   {
     "id": 3,
@@ -51,7 +56,8 @@ export const misiones = [
     ],
     "listAstronautas": [
       { id: 1, nombre: "Alex", rol: "Ingeniero" }
-    ]
+    ],
+    "estado": "Disponible"
   },
   {
     "id": 4,
@@ -69,7 +75,8 @@ export const misiones = [
     ],
     "listAstronautas": [
       { id: 1, nombre: "Alex", rol: "Ingeniero" }
-    ]
+    ],
+    "estado": "Disponible"
   },
   {
     "id": 5,
@@ -106,7 +113,8 @@ export const misiones = [
     ],
     "listAstronautas": [
       { id: 1, nombre: "Alex", rol: "Ingeniero" }
-    ]
+    ],
+    "estado": "Disponible"
   },
   {
     "id": 7,
@@ -124,7 +132,8 @@ export const misiones = [
     ],
     "listAstronautas": [
       { id: 1, nombre: "Alex", rol: "Ingeniero" }
-    ]
+    ],
+    "estado": "Disponible"
   },
   {
     "id": 8,
@@ -142,7 +151,8 @@ export const misiones = [
     ],
     "listAstronautas": [
       { id: 1, nombre: "Alex", rol: "Ingeniero" }
-    ]
+    ],
+    "estado": "Disponible"
   },
   {
     "id": 9,
@@ -159,7 +169,8 @@ export const misiones = [
     ],
     "listAstronautas": [
       { id: 1, nombre: "Alex", rol: "Ingeniero" }
-    ]
+    ],
+    "estado": "Disponible"
   },
   {
     "id": 10,
@@ -195,7 +206,8 @@ export const misiones = [
     ],
     "listAstronautas": [
       { id: 1, nombre: "Alex", rol: "Ingeniero" }
-    ]
+    ],
+    "estado": "Disponible"
   },
   {
     "id": 12,
@@ -214,6 +226,7 @@ export const misiones = [
     ],
     "listAstronautas": [
       { id: 1, nombre: "Alex", rol: "Ingeniero" }
-    ]
+    ],
+    "estado": "Disponible"
   }
 ];

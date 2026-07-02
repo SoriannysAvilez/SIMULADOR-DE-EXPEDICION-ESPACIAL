@@ -25,18 +25,22 @@ export function initRecursos() {
 
     $comprarComida.addEventListener("click", () => {
         recursos.aumentarCantidad("comida", 100);
+        recursos.disminuirCantidad("monedas", 10);
     });
 
     $comprarOxigeno.addEventListener("click", () => {
         recursos.aumentarCantidad("oxigeno", 100);
+        recursos.disminuirCantidad("monedas", 10);
     });
 
     $comprarEnergia.addEventListener("click", () => {
         recursos.aumentarCantidad("energia", 100);
+        recursos.disminuirCantidad("monedas", 10);
     });
 
     $comprarCombustible.addEventListener("click", () => {
         recursos.aumentarCantidad("combustible", 100);
+        recursos.disminuirCantidad("monedas", 10);
     });
 }
 function render(element) {
