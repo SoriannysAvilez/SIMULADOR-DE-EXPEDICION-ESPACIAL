@@ -1,9 +1,8 @@
-import "../../css/styles.css";
-import { historial as datosIniciales } from "../../data/historial.js";
 import { renderCardHistorial } from "../../componentes/cards/cardHistorial.js";
 import { ElementoBuilder } from "../../scripts/elementHtml.js";
+import historial from "./historial.js";
 
-let listaHistorial = [...datosIniciales];
+let listaHistorial = historial;
 
 
 // ESTRUCTURA DE LA PÁGINA
@@ -27,7 +26,7 @@ export function paginaHistorial() {
 // LÓGICA DE NEGOCIO
 
 function mostrarHistorial() {
-    return listaHistorial.slice().sort((a, b) => new Date(a.fecha) - new Date(b.fecha)).reverse();
+    return listaHistorial.historial.slice().sort((a, b) => new Date(a.fecha) - new Date(b.fecha)).reverse();
 }
 
 

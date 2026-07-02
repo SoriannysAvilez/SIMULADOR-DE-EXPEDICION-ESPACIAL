@@ -22,12 +22,19 @@
 // 5. Agregar cada card al contenedor
 // 6. Llamar a la función al final del archivo
 
-import { historial } from "../../data/historial.js";
+import { historial as historialData } from "../../data/historial.js";
 
 export class Historial {
     historial = [];
 
     constructor() {
-        this.historial = historial;
+        this.historial = historialData;
+    }
+    push(registro) {
+        this.historial.unshift(registro);
     }
 }
+
+const historial = new Historial();
+
+export default historial; 
